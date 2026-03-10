@@ -1,0 +1,214 @@
+﻿antecedents,consequents,support,confidence,lift
+"Xe đưa đón sân bay, Khách sạn 4 sao, Buffet tối",Vé máy bay,0.0848,0.979214780600462,1.9623542697404048
+"Xe đưa đón sân bay, Buffet tối, Spa & Massage",Vé máy bay,0.1002,0.9766081871345029,1.957130635540086
+"Xe đưa đón sân bay, Buffet tối, Khách sạn 5 sao",Vé máy bay,0.0827,0.9706572769953051,1.9452049639184472
+"Vé khu vui chơi, Xe đưa đón sân bay, Spa & Massage",Vé máy bay,0.059,0.9688013136288998,1.941485598454709
+"Xe đưa đón sân bay, Khách sạn 4 sao, Spa & Massage",Vé máy bay,0.0713,0.96875,1.941382765531062
+"Xe đưa đón sân bay, Buffet tối, Vé khu vui chơi",Vé máy bay,0.0662,0.9566473988439306,1.91712905579946
+"Xe đưa đón sân bay, Spa & Massage, Khách sạn 5 sao",Vé máy bay,0.0727,0.9553219448094612,1.9144728352895013
+"Spa & Massage, Khách sạn 4 sao, Buffet tối",Vé máy bay,0.0615,0.9490740740740741,1.9019520522526534
+"Spa & Massage, Buffet tối, Khách sạn 5 sao",Vé máy bay,0.064,0.9453471196454949,1.8944832057023946
+"Vé khu vui chơi, Buffet tối, Spa & Massage",Vé máy bay,0.0509,0.9443413729128014,1.8924676811879788
+"Xe đưa đón sân bay, Buffet tối",Vé máy bay,0.1714,0.9259859535386278,1.8556832736245046
+"Xe đưa đón sân bay, Spa & Massage",Vé máy bay,0.1464,0.9127182044887782,1.8290945981739042
+"Xe đưa đón sân bay, Khách sạn 4 sao",Vé máy bay,0.1243,0.889763779527559,1.7830937465482144
+"Spa & Massage, Buffet tối",Vé máy bay,0.1285,0.8868184955141477,1.7771913737758471
+"Xe đưa đón sân bay, Khách sạn 5 sao",Vé máy bay,0.1218,0.8826086956521739,1.768754901106561
+"Vé khu vui chơi, Xe đưa đón sân bay",Vé máy bay,0.1012,0.8823016564952049,1.7681395921747594
+"Khách sạn 4 sao, Buffet tối",Vé máy bay,0.1073,0.8681229773462784,1.739725405503564
+"Buffet tối, Khách sạn 5 sao",Vé máy bay,0.1075,0.8648431214802896,1.7331525480566927
+"Spa & Massage, Khách sạn 4 sao",Vé máy bay,0.0897,0.8559160305343512,1.7152625862411848
+"Spa & Massage, Khách sạn 5 sao",Vé máy bay,0.0945,0.8528880866425993,1.7091945624100187
+"Vé khu vui chơi, Buffet tối",Vé máy bay,0.0863,0.8314065510597303,1.6661453929052712
+"Vé khu vui chơi, Spa & Massage",Vé máy bay,0.077,0.8306364617044228,1.664602127664174
+"Vé khu vui chơi, Khách sạn 5 sao",Vé máy bay,0.0651,0.8117206982543642,1.6266947860808902
+Xe đưa đón sân bay,Vé máy bay,0.2583,0.8087038196618659,1.620648937198128
+"Vé khu vui chơi, Khách sạn 4 sao",Vé máy bay,0.0638,0.8015075376884421,1.6062275304377596
+"Spa & Massage, Khách sạn 4 sao, Vé máy bay",Xe đưa đón sân bay,0.0713,0.7948717948717949,2.488640560024405
+"Khách sạn 4 sao, Buffet tối, Vé máy bay",Xe đưa đón sân bay,0.0848,0.7903075489282385,2.4743504975837145
+"Tour trong ngày, Khách sạn 3 sao",Thuê xe máy,0.1258,0.7882205513784462,1.86428701839746
+"Spa & Massage, Buffet tối, Vé máy bay",Xe đưa đón sân bay,0.1002,0.7797665369649806,2.4413479554319992
+"Spa & Massage, Khách sạn 4 sao, Buffet tối",Xe đưa đón sân bay,0.0502,0.7746913580246915,2.4254582280046693
+Buffet tối,Vé máy bay,0.2273,0.7733923103096292,1.5498843893980545
+"Tour trong ngày, Homestay",Thuê xe máy,0.1189,0.76957928802589,1.8201969915465706
+"Spa & Massage, Vé máy bay, Khách sạn 5 sao",Xe đưa đón sân bay,0.0727,0.7693121693121693,2.408616685385627
+"Buffet tối, Vé máy bay, Khách sạn 5 sao",Xe đưa đón sân bay,0.0827,0.7693023255813953,2.408585865940499
+"Vé khu vui chơi, Buffet tối, Vé máy bay",Xe đưa đón sân bay,0.0662,0.7670915411355735,2.401664186398164
+"Vé khu vui chơi, Spa & Massage, Vé máy bay",Xe đưa đón sân bay,0.059,0.7662337662337662,2.398978604363701
+Spa & Massage,Vé máy bay,0.1971,0.7580769230769231,1.5191922306150762
+"Buffet tối, Vé máy bay",Xe đưa đón sân bay,0.1714,0.7540695116586009,2.3608938999956197
+"Spa & Massage, Vé máy bay",Xe đưa đón sân bay,0.1464,0.7427701674277017,2.3255171178074567
+"Tour trong ngày, Vé máy bay",Thuê xe máy,0.075,0.7360157016683022,1.7408129178531273
+"Khách sạn 4 sao, Vé máy bay",Xe đưa đón sân bay,0.1243,0.7333333333333333,2.29597161344187
+"Vé máy bay, Khách sạn 5 sao",Xe đưa đón sân bay,0.1218,0.7289048473967684,2.2821065979861253
+"Vé khu vui chơi, Vé máy bay",Xe đưa đón sân bay,0.1012,0.7202846975088967,2.2551180260140784
+"Khách sạn 3 sao, Vé máy bay",Thuê xe máy,0.0568,0.718987341772152,1.7005377052321475
+Khách sạn 4 sao,Vé máy bay,0.1695,0.7173085061362675,1.4374919962650652
+Tour trong ngày,Thuê xe máy,0.2565,0.7156808035714286,1.6927171323827546
+Khách sạn 5 sao,Vé máy bay,0.1671,0.7134927412467976,1.4298451728392738
+"Spa & Massage, Buffet tối",Xe đưa đón sân bay,0.1026,0.7080745341614907,2.2168895872307157
+"Spa & Massage, Khách sạn 4 sao",Xe đưa đón sân bay,0.0736,0.7022900763358778,2.1987791995487718
+"Khách sạn 4 sao, Buffet tối",Xe đưa đón sân bay,0.0866,0.7006472491909385,2.1936357206979915
+"Spa & Massage, Buffet tối","Xe đưa đón sân bay, Vé máy bay",0.1002,0.6915113871635611,2.677163713370349
+"Spa & Massage, Khách sạn 5 sao",Xe đưa đón sân bay,0.0761,0.6868231046931408,2.1503541161338156
+"Khách sạn 4 sao, Buffet tối","Xe đưa đón sân bay, Vé máy bay",0.0848,0.686084142394822,2.6561523127945104
+"Spa & Massage, Khách sạn 4 sao, Vé máy bay",Buffet tối,0.0615,0.68561872909699,2.332829973109867
+"Buffet tối, Khách sạn 5 sao",Xe đưa đón sân bay,0.0852,0.6854384553499598,2.1460189585158416
+Khách sạn 3 sao,Thuê xe máy,0.1951,0.6850421348314607,1.620251028456624
+"Xe đưa đón sân bay, Spa & Massage, Vé máy bay",Buffet tối,0.1002,0.6844262295081966,2.328772471957117
+Vé khu vui chơi,Vé máy bay,0.1405,0.6840311587147031,1.3708039252799662
+"Xe đưa đón sân bay, Khách sạn 4 sao, Vé máy bay",Buffet tối,0.0848,0.6822204344328239,2.321267214810561
+"Xe đưa đón sân bay, Khách sạn 4 sao, Spa & Massage",Buffet tối,0.0502,0.6820652173913044,2.320739086054115
+"Spa & Massage, Khách sạn 4 sao","Xe đưa đón sân bay, Vé máy bay",0.0713,0.6803435114503816,2.633927647891528
+"Xe đưa đón sân bay, Vé máy bay, Khách sạn 5 sao",Buffet tối,0.0827,0.6789819376026272,2.3102481714958394
+"Spa & Massage, Vé máy bay, Khách sạn 5 sao",Buffet tối,0.064,0.6772486772486772,2.3043507221799158
+"Vé khu vui chơi, Buffet tối",Xe đưa đón sân bay,0.0692,0.6666666666666666,2.0872469213107907
+"Buffet tối, Khách sạn 5 sao","Xe đưa đón sân bay, Vé máy bay",0.0827,0.66532582461786,2.5757871646065045
+"Xe đưa đón sân bay, Vé máy bay",Buffet tối,0.1714,0.6635694928377855,2.257807052867593
+"Vé khu vui chơi, Khách sạn 4 sao",Xe đưa đón sân bay,0.0528,0.6633165829145728,2.0767582433142544
+"Vé máy bay, Homestay",Thuê xe máy,0.0505,0.6627296587926509,1.5674779063213125
+"Vé khu vui chơi, Spa & Massage, Vé máy bay",Buffet tối,0.0509,0.6610389610389611,2.2491968732186494
+Homestay,Thuê xe máy,0.185,0.6607142857142857,1.5627111771861062
+"Vé khu vui chơi, Spa & Massage",Xe đưa đón sân bay,0.0609,0.656957928802589,2.0568501214858763
+"Spa & Massage, Khách sạn 5 sao","Xe đưa đón sân bay, Vé máy bay",0.0727,0.6561371841155235,2.5402136434979616
+"Xe đưa đón sân bay, Vé khu vui chơi, Vé máy bay",Buffet tối,0.0662,0.6541501976284585,2.2257577326589266
+"Spa & Massage, Vé máy bay",Buffet tối,0.1285,0.6519533231861999,2.218282828125893
+"Khách sạn 3 sao, Thuê xe máy",Tour trong ngày,0.1258,0.6447975397232188,1.7991002782455883
+"Vé máy bay, Khách sạn 5 sao",Buffet tối,0.1075,0.6433273488928785,2.188932796505201
+"Homestay, Thuê xe máy",Tour trong ngày,0.1189,0.6427027027027027,1.793255308880309
+"Vé khu vui chơi, Khách sạn 5 sao",Xe đưa đón sân bay,0.0514,0.6408977556109726,2.0065678009109975
+"Xe đưa đón sân bay, Spa & Massage",Buffet tối,0.1026,0.6396508728179552,2.1764235209865777
+"Vé khu vui chơi, Buffet tối","Xe đưa đón sân bay, Vé máy bay",0.0662,0.6377649325626203,2.4690860726388713
+"Vé khu vui chơi, Spa & Massage","Xe đưa đón sân bay, Vé máy bay",0.059,0.6364617044228694,2.4640406675294986
+"Khách sạn 4 sao, Vé máy bay",Buffet tối,0.1073,0.6330383480825958,2.1539242874535414
+"Vé máy bay, Thuê xe máy",Tour trong ngày,0.075,0.6313131313131313,1.7614763708513708
+Buffet tối,Xe đưa đón sân bay,0.1851,0.6298060564817966,1.9718411286217798
+"Xe đưa đón sân bay, Spa & Massage","Buffet tối, Vé máy bay",0.1002,0.6246882793017456,2.74829863309171
+"Xe đưa đón sân bay, Khách sạn 4 sao",Buffet tối,0.0866,0.6198997852541159,2.1092200927326163
+"Spa & Massage, Khách sạn 4 sao",Buffet tối,0.0648,0.6183206106870228,2.103846923058941
+"Xe đưa đón sân bay, Khách sạn 5 sao",Buffet tối,0.0852,0.6173913043478261,2.1006849416394218
+Spa & Massage,Xe đưa đón sân bay,0.1604,0.6169230769230769,1.9315061894899088
+"Vé khu vui chơi, Vé máy bay",Buffet tối,0.0863,0.6142348754448398,2.0899451359130308
+"Spa & Massage, Khách sạn 5 sao",Buffet tối,0.0677,0.6110108303249098,2.0789752648006457
+"Xe đưa đón sân bay, Khách sạn 4 sao","Buffet tối, Vé máy bay",0.0848,0.6070150322118827,2.6705456762511335
+Thuê xe máy,Tour trong ngày,0.2565,0.6066698202459792,1.6927171323827543
+"Xe đưa đón sân bay, Vé khu vui chơi",Buffet tối,0.0692,0.6033129904097646,2.0527832269811657
+"Xe đưa đón sân bay, Khách sạn 5 sao","Buffet tối, Vé máy bay",0.0827,0.5992753623188405,2.636495214777125
+"Xe đưa đón sân bay, Vé máy bay, Khách sạn 5 sao",Spa & Massage,0.0727,0.59688013136289,2.2956928129341923
+"Buffet tối, Vé máy bay, Khách sạn 5 sao",Spa & Massage,0.064,0.5953488372093023,2.289803220035778
+Khách sạn 4 sao,Xe đưa đón sân bay,0.1397,0.5911976301311891,1.8509631500663402
+"Vé khu vui chơi, Buffet tối, Vé máy bay",Spa & Massage,0.0509,0.589803012746234,2.268473125947054
+Khách sạn 5 sao,Xe đưa đón sân bay,0.138,0.5892399658411615,1.8448339569228598
+"Spa & Massage, Khách sạn 4 sao","Buffet tối, Vé máy bay",0.0615,0.5868320610687022,2.5817512585512636
+"Xe đưa đón sân bay, Buffet tối, Vé máy bay",Spa & Massage,0.1002,0.5845974329054843,2.248451665021093
+Buffet tối,"Xe đưa đón sân bay, Vé máy bay",0.1714,0.5831915617556992,2.257807052867593
+"Vé khu vui chơi, Xe đưa đón sân bay, Vé máy bay",Spa & Massage,0.059,0.5830039525691699,2.2423228944968074
+"Vé khu vui chơi, Spa & Massage",Buffet tối,0.0539,0.5814455231930961,1.9783787791531
+"Xe đưa đón sân bay, Khách sạn 4 sao, Buffet tối",Spa & Massage,0.0502,0.5796766743648961,2.229525670634216
+Xe đưa đón sân bay,Buffet tối,0.1851,0.5795241077019411,1.9718411286217798
+"Spa & Massage, Khách sạn 5 sao","Buffet tối, Vé máy bay",0.064,0.5776173285198556,2.5412113001313488
+"Xe đưa đón sân bay, Vé khu vui chơi","Buffet tối, Vé máy bay",0.0662,0.5771578029642546,2.5391896302870856
+"Xe đưa đón sân bay, Khách sạn 4 sao, Vé máy bay",Spa & Massage,0.0713,0.5736122284794851,2.2062008787672505
+"Khách sạn 4 sao, Buffet tối, Vé máy bay",Spa & Massage,0.0615,0.5731593662628145,2.204459101010825
+"Xe đưa đón sân bay, Vé máy bay",Spa & Massage,0.1464,0.5667828106852498,2.179933887250961
+"Vé máy bay, Khách sạn 5 sao",Spa & Massage,0.0945,0.5655296229802513,2.175113934539428
+"Buffet tối, Vé máy bay",Spa & Massage,0.1285,0.5653321601407831,2.174354462079935
+Spa & Massage,"Xe đưa đón sân bay, Vé máy bay",0.1464,0.563076923076923,2.1799338872509604
+Khách sạn 3 sao,Tour trong ngày,0.1596,0.5603932584269663,1.563597261235955
+Vé khu vui chơi,Xe đưa đón sân bay,0.1147,0.5584225900681596,1.7483487478652462
+Spa & Massage,Buffet tối,0.1449,0.5573076923076923,1.8962493783861596
+"Xe đưa đón sân bay, Buffet tối",Spa & Massage,0.1026,0.5542949756888169,2.1319037526492957
+Homestay,Tour trong ngày,0.1545,0.5517857142857142,1.539580676020408
+"Xe đưa đón sân bay, Khách sạn 5 sao",Spa & Massage,0.0761,0.5514492753623188,2.120958751393534
+"Vé khu vui chơi, Spa & Massage","Buffet tối, Vé máy bay",0.0509,0.5490830636461704,2.4156755989712733
+"Vé khu vui chơi, Vé máy bay",Spa & Massage,0.077,0.5480427046263344,2.107856556255132
+"Buffet tối, Khách sạn 5 sao",Spa & Massage,0.0677,0.5446500402252614,2.094807847020236
+"Xe đưa đón sân bay, Buffet tối","Spa & Massage, Vé máy bay",0.1002,0.5413290113452188,2.746468855125413
+Xe đưa đón sân bay,"Buffet tối, Vé máy bay",0.1714,0.5366311834690043,2.3608938999956193
+"Vé khu vui chơi, Xe đưa đón sân bay",Spa & Massage,0.0609,0.5309503051438536,2.0421165582455907
+Khách sạn 5 sao,Buffet tối,0.1243,0.5307429547395388,1.8058623842787982
+"Khách sạn 4 sao, Vé máy bay",Spa & Massage,0.0897,0.5292035398230088,2.0353982300884956
+"Xe đưa đón sân bay, Khách sạn 4 sao",Spa & Massage,0.0736,0.5268432355046528,2.026320136556357
+"Xe đưa đón sân bay, Khách sạn 5 sao","Spa & Massage, Vé máy bay",0.0727,0.5268115942028985,2.67281377068949
+Khách sạn 4 sao,"Xe đưa đón sân bay, Vé máy bay",0.1243,0.5260262378332627,2.0364933714024884
+"Khách sạn 4 sao, Buffet tối",Spa & Massage,0.0648,0.5242718446601942,2.0164301717699775
+Khách sạn 4 sao,Buffet tối,0.1236,0.5230639018197207,1.779734269546515
+Khách sạn 5 sao,"Xe đưa đón sân bay, Vé máy bay",0.1218,0.520068317677199,2.013427478425083
+"Vé khu vui chơi, Buffet tối",Spa & Massage,0.0539,0.5192678227360309,1.9971839336001187
+Vé máy bay,Xe đưa đón sân bay,0.2583,0.5176352705410822,1.620648937198128
+"Buffet tối, Khách sạn 5 sao","Spa & Massage, Vé máy bay",0.064,0.5148833467417538,2.612295011373688
+"Vé khu vui chơi, Xe đưa đón sân bay","Spa & Massage, Vé máy bay",0.059,0.5143853530950305,2.6097684073821945
+"Xe đưa đón sân bay, Khách sạn 4 sao","Spa & Massage, Vé máy bay",0.0713,0.5103793843951325,2.5894438579154366
+"Spa & Massage, Vé máy bay","Xe đưa đón sân bay, Buffet tối",0.1002,0.5083713850837138,2.7464688551254124
+Vé khu vui chơi,Buffet tối,0.1038,0.5053554040895814,1.7194807896889464
+Xe đưa đón sân bay,Spa & Massage,0.1604,0.5021916092673763,1.9315061894899086
+"Khách sạn 4 sao, Vé máy bay","Xe đưa đón sân bay, Buffet tối",0.0848,0.5002949852507375,2.7028362250174904
+"Spa & Massage, Buffet tối, Vé máy bay",Khách sạn 5 sao,0.064,0.4980544747081712,2.126620301913626
+"Khách sạn 4 sao, Buffet tối","Spa & Massage, Vé máy bay",0.0615,0.4975728155339806,2.524468876377375
+"Xe đưa đón sân bay, Spa & Massage, Vé máy bay",Khách sạn 5 sao,0.0727,0.49658469945355194,2.1203445749511185
+"Vé máy bay, Khách sạn 5 sao","Xe đưa đón sân bay, Buffet tối",0.0827,0.4949132256134051,2.6737613485327127
+"Xe đưa đón sân bay, Buffet tối, Vé máy bay",Khách sạn 4 sao,0.0848,0.49474912485414235,2.0937330717483804
+Spa & Massage,"Buffet tối, Vé máy bay",0.1285,0.49423076923076925,2.174354462079935
+Buffet tối,Spa & Massage,0.1449,0.4930248383804015,1.8962493783861596
+Vé khu vui chơi,"Xe đưa đón sân bay, Vé máy bay",0.1012,0.49269717624148,1.907460999773442
+"Tour trong ngày, Thuê xe máy",Khách sạn 3 sao,0.1258,0.490448343079922,1.7220798563199509
+"Vé khu vui chơi, Buffet tối","Spa & Massage, Vé máy bay",0.0509,0.49036608863198455,2.487905066626
+"Xe đưa đón sân bay, Buffet tối, Spa & Massage",Khách sạn 4 sao,0.0502,0.4892787524366472,2.0705829557200475
+"Xe đưa đón sân bay, Spa & Massage, Vé máy bay",Khách sạn 4 sao,0.0713,0.4870218579234973,2.0610319844413763
+"Xe đưa đón sân bay, Buffet tối, Vé máy bay",Khách sạn 5 sao,0.0827,0.48249708284714116,2.0601924972123875
+"Xe đưa đón sân bay, Vé máy bay",Khách sạn 4 sao,0.1243,0.4812233836624081,2.0364933714024884
+"Spa & Massage, Vé máy bay",Khách sạn 5 sao,0.0945,0.4794520547945206,2.04719066948984
+"Spa & Massage, Khách sạn 4 sao","Xe đưa đón sân bay, Buffet tối",0.0502,0.47900763358778625,2.5878316239210495
+"Spa & Massage, Buffet tối, Vé máy bay",Khách sạn 4 sao,0.0615,0.47859922178988323,2.025388158230568
+"Vé máy bay, Thuê xe máy",Khách sạn 3 sao,0.0568,0.4781144781144781,1.6787727461884765
+"Xe đưa đón sân bay, Spa & Massage",Khách sạn 5 sao,0.0761,0.4744389027431422,2.025785238015125
+Khách sạn 5 sao,Spa & Massage,0.1108,0.4730999146029035,1.8196150561650135
+"Buffet tối, Vé máy bay",Khách sạn 5 sao,0.1075,0.47294324681038274,2.0193990043141876
+"Buffet tối, Vé máy bay",Khách sạn 4 sao,0.1073,0.4720633523977123,1.99772895640166
+"Xe đưa đón sân bay, Vé máy bay",Khách sạn 5 sao,0.1218,0.47154471544715454,2.0134274784250836
+"Vé khu vui chơi, Vé máy bay","Xe đưa đón sân bay, Buffet tối",0.0662,0.4711743772241992,2.545512572794161
+"Xe đưa đón sân bay, Buffet tối",Khách sạn 4 sao,0.0866,0.46785521339816316,1.979920496818295
+"Spa & Massage, Buffet tối",Khách sạn 5 sao,0.0677,0.46721877156659763,1.9949563260742855
+"Tour trong ngày, Thuê xe máy",Homestay,0.1189,0.4635477582846004,1.655527708159287
+"Vé khu vui chơi, Vé máy bay",Khách sạn 5 sao,0.0651,0.46334519572953736,1.9784167195966582
+Thuê xe máy,Khách sạn 3 sao,0.1951,0.46144749290444653,1.620251028456624
+"Vé khu vui chơi, Xe đưa đón sân bay",Khách sạn 4 sao,0.0528,0.46033129904097647,1.9480799790138656
+"Xe đưa đón sân bay, Buffet tối",Khách sạn 5 sao,0.0852,0.46029173419773095,1.9653788821423184
+Khách sạn 5 sao,"Buffet tối, Vé máy bay",0.1075,0.4590093936806149,2.0193990043141876
+"Xe đưa đón sân bay, Spa & Massage",Khách sạn 4 sao,0.0736,0.45885286783042395,1.9418233932730593
+Xe đưa đón sân bay,"Spa & Massage, Vé máy bay",0.1464,0.4583594239198497,2.3255171178074567
+"Xe đưa đón sân bay, Buffet tối","Khách sạn 4 sao, Vé máy bay",0.0848,0.4581307401404647,2.7028362250174904
+Vé máy bay,Buffet tối,0.2273,0.45551102204408817,1.5498843893980543
+"Spa & Massage, Vé máy bay",Khách sạn 4 sao,0.0897,0.4550989345509894,1.9259370907786262
+"Vé khu vui chơi, Vé máy bay",Khách sạn 4 sao,0.0638,0.4540925266903914,1.9216780647075387
+Khách sạn 4 sao,"Buffet tối, Vé máy bay",0.1073,0.45408379179009734,1.99772895640166
+"Xe đưa đón sân bay, Spa & Massage","Vé máy bay, Khách sạn 5 sao",0.0727,0.45324189526184544,2.7123991338231326
+Vé khu vui chơi,Spa & Massage,0.0927,0.45131450827653363,1.7358250318328217
+"Vé khu vui chơi, Xe đưa đón sân bay",Khách sạn 5 sao,0.0514,0.4481255448997385,1.9134310200672011
+"Spa & Massage, Buffet tối",Khách sạn 4 sao,0.0648,0.44720496894409933,1.8925305499115501
+"Xe đưa đón sân bay, Buffet tối","Vé máy bay, Khách sạn 5 sao",0.0827,0.4467855213398163,2.6737613485327127
+Tour trong ngày,Khách sạn 3 sao,0.1596,0.4453125,1.563597261235955
+"Xe đưa đón sân bay, Spa & Massage","Khách sạn 4 sao, Vé máy bay",0.0713,0.44451371571072323,2.622499797703382
+Khách sạn 4 sao,Spa & Massage,0.1048,0.4435040203131612,1.7057846935121586
+Khách sạn 3 sao,"Tour trong ngày, Thuê xe máy",0.1258,0.4417134831460674,1.7220798563199509
+"Spa & Massage, Buffet tối","Vé máy bay, Khách sạn 5 sao",0.064,0.4416839199447895,2.643231118759961
+"Buffet tối, Vé máy bay","Xe đưa đón sân bay, Spa & Massage",0.1002,0.44082710074791026,2.7482986330917103
+Thuê xe máy,Homestay,0.185,0.43755912961210974,1.562711177186106
+Xe đưa đón sân bay,Khách sạn 4 sao,0.1397,0.4373825923606762,1.8509631500663404
+Buffet tối,"Spa & Massage, Vé máy bay",0.1285,0.43722354542361347,2.2182828281258926
+"Vé máy bay, Khách sạn 5 sao","Xe đưa đón sân bay, Spa & Massage",0.0727,0.4350688210652304,2.7123991338231326
+Xe đưa đón sân bay,Khách sạn 5 sao,0.138,0.43206011271133377,1.8448339569228598
+Tour trong ngày,Homestay,0.1545,0.4310825892857143,1.539580676020408
+Spa & Massage,Khách sạn 5 sao,0.1108,0.4261538461538461,1.8196150561650133
+"Vé máy bay, Thuê xe máy",Homestay,0.0505,0.4250841750841751,1.518157768157768
+Homestay,"Tour trong ngày, Thuê xe máy",0.1189,0.4246428571428571,1.655527708159287
+"Spa & Massage, Buffet tối","Khách sạn 4 sao, Vé máy bay",0.0615,0.4244306418219462,2.504015585970184
+Buffet tối,Khách sạn 5 sao,0.1243,0.4229329703980946,1.8058623842787984
+"Khách sạn 4 sao, Vé máy bay","Xe đưa đón sân bay, Spa & Massage",0.0713,0.4206489675516224,2.622499797703382
+Buffet tối,Khách sạn 4 sao,0.1236,0.4205512078938415,1.7797342695465148
+Vé khu vui chơi,"Buffet tối, Vé máy bay",0.0863,0.4201557935735151,1.8484636760823367
+"Vé khu vui chơi, Vé máy bay","Xe đưa đón sân bay, Spa & Massage",0.059,0.4199288256227757,2.6180101348053353
+"Khách sạn 4 sao, Buffet tối","Xe đưa đón sân bay, Spa & Massage",0.0502,0.40614886731391586,2.5321001702862587
+Khách sạn 5 sao,"Spa & Massage, Vé máy bay",0.0945,0.4035012809564475,2.04719066948984
+Spa & Massage,Khách sạn 4 sao,0.1048,0.40307692307692305,1.7057846935121583
+"Xe đưa đón sân bay, Spa & Massage, Vé máy bay",Vé khu vui chơi,0.059,0.40300546448087426,1.962051920549534
